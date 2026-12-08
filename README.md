@@ -21,6 +21,9 @@ Here are some ideas to get you started:
 <p align="center">
   <img src="unicorn-45.gif" width="300">
 </p>
+<p align="left">
+  <img src="cinnamoroll-overwhelmed-by-yummies-usagif.gif" width="300">
+</p>
 
 <p align="center">
   Computer Science Student | Developer
