@@ -1,4 +1,4 @@
-## Hie there 
+##                 Hie there 
 
 <!--
 **shreyuk124/shreyuk124** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -15,16 +15,18 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 <h1 align="center">
-  Welcome to my little pixel world! ♡
+  Welcome to my little nook on the web ^_^ 
 </h1>
 
 <p align="center">
   <img src="unicorn-45.gif" width="300">
 </p>
 <p align="left">
-  <img src="cinnamoroll-overwhelmed-by-yummies-usagif.gif" width="300">
+  <img src="cinnamoroll-overwhelmed-by-yummies-usagif.gif" width="400">
 </p>
-
+<p align="right">
+  <img src="cinnamoroll-super-happy-sticker-usagif.gif" width="300">
+</p>
 <p align="center">
   Computer Science Student | Developer
 </p>
