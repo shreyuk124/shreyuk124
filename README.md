@@ -19,7 +19,7 @@ Here are some ideas to get you started:
 </h1>
 
 <p align="center">
-  <img src="unicorn-45.gif" width="300">
+  <img src="cinnamoroll-crazy-dance-usagif.gif" width="350">
 </p>
 <p align="left">
   <img src="cinnamoroll-overwhelmed-by-yummies-usagif.gif" width="400">
